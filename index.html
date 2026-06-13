@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progetti degli Studenti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Showcase Progetti</p>
+      <h1>I progetti <span>degli studenti</span></h1>
+      <p>Scegli un progetto principale per vedere tutti i lavori realizzati al suo interno.</p>
+    </div>
+  </header>
+
+  <main>
+    <div id="macro"></div>
+  </main>
+
+  <footer>Realizzato con GitHub Pages &middot; MakerDojo</footer>
+
+  <script src="data.js"></script>
+  <script>
+    const macro = document.getElementById('macro');
+    PROGETTI.forEach((p, i) => {
+      const n = p.sottoprogetti.length;
+      const a = document.createElement('a');
+      a.className = 'macro-card';
+      a.href = `progetto.html?id=${i}`;
+      a.innerHTML = `
+        <div class="macro-tag">${p.sottotitolo || ''}</div>
+        <h2>${p.titolo}</h2>
+        <p>${p.descrizione}</p>
+        <div class="macro-foot">
+          <span class="macro-count">${n} ${n === 1 ? 'progetto' : 'progetti'}</span>
+          <span class="macro-cta">Apri
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </div>`;
+      macro.appendChild(a);
+    });
+  </script>
+
+</body>
+</html>
