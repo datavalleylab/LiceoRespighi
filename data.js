@@ -1,44 +1,85 @@
 /* =================================================================
    QUESTO È L'UNICO FILE DA MODIFICARE.
 
-   Per ora c'è UN progetto principale con i 9 lavori.
-   Il secondo progetto è pronto più sotto, commentato: quando vorrai
-   aggiungerlo, togli i /* e */ attorno al blocco e compilalo.
+   Ci sono DUE progetti principali. Dentro ciascuno, nella lista
+   "sottoprogetti", ci sono i relativi PDF.
 
-   NOTA: il campo "file" è scritto IDENTICO al nome del PDF nella
-   cartella pdf/, comprese le maiuscole (GitHub distingue
-   maiuscole/minuscole). Non modificarlo se non rinomini il file.
+   --> Per SPOSTARE un progetto da un principale all'altro:
+       taglia un blocco { ... } da una lista "sottoprogetti"
+       e incollalo nell'altra. Attento alle virgole:
+       ogni blocco è separato da una virgola, tranne l'ultimo.
+
+   --> I "file" devono corrispondere ESATTAMENTE ai nomi nella
+       cartella pdf/ (maiuscole/minuscole comprese).
    ================================================================= */
 
 const PROGETTI = [
   {
-    titolo: "Respighi Data Valley Lab",
-    sottotitolo: "04.06.2026",
-    descrizione: "I lavori realizzati durante il laboratorio.",
+    titolo: "Progetto Principale 1",
+    sottotitolo: "Data Valley Lab · 04.06.2026",
+    descrizione: "Descrizione del primo progetto principale.",
     sottoprogetti: [
-      { titolo: "Hash",                    team: "", descrizione: "", file: "pdf/hash.pdf" },
-      { titolo: "Mint",                    team: "", descrizione: "", file: "pdf/Mint.pdf" },
-      { titolo: "TheBlock",                team: "", descrizione: "", file: "pdf/TheBlock.pdf" },
-      { titolo: "Token",                   team: "", descrizione: "", file: "pdf/Token.pdf" },
-      { titolo: "Team Oracle",             team: "", descrizione: "", file: "pdf/teamoracle.pdf" },
-      { titolo: "RespiGreen",              team: "", descrizione: "", file: "pdf/RespiGreen.pdf" },
-      { titolo: "Dispen",                  team: "", descrizione: "", file: "pdf/dispen.pdf" },
-      { titolo: "Serteam",                 team: "", descrizione: "", file: "pdf/serteam.pdf" },
-      { titolo: "L'ultimo spenga la luce", team: "", descrizione: "", file: "pdf/lultimospengalaluce.pdf" }
+      {
+        titolo: "RespiGreen",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/RespiGreen.pdf"
+      },
+      {
+        titolo: "Hash",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/hash.pdf"
+      },
+      {
+        titolo: "Mint",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/Mint.pdf"
+      },
+      {
+        titolo: "Token",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/Token.pdf"
+      },
+      {
+        titolo: "TheBlock",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/TheBlock.pdf"
+      }
+    ]
+  },
+  {
+    titolo: "Progetto Principale 2",
+    sottotitolo: "Data Valley Lab · 04.06.2026",
+    descrizione: "Descrizione del secondo progetto principale.",
+    sottoprogetti: [
+      {
+        titolo: "Team Oracle",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/teamoracle.pdf"
+      },
+      {
+        titolo: "SerTeam",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/serteam.pdf"
+      },
+      {
+        titolo: "Dispen",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/dispen.pdf"
+      },
+      {
+        titolo: "L'ultimo spenga la luce",
+        team: "",
+        descrizione: "Breve descrizione del progetto.",
+        file: "pdf/lultimospengalaluce.pdf"
+      }
     ]
   }
-
-  /* === SECONDO PROGETTO (da attivare in seguito) =====================
-     Quando sei pronto: aggiungi una virgola dopo la } qui sopra,
-     poi togli questa riga di commento e quella finale.
-
-  ,{
-    titolo: "Secondo Progetto",
-    sottotitolo: "",
-    descrizione: "",
-    sottoprogetti: [
-      { titolo: "Nome lavoro", team: "", descrizione: "", file: "pdf/nomefile.pdf" }
-    ]
-  }
-  ==================================================================== */
 ];
